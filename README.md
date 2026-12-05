@@ -48,6 +48,7 @@ performance, including:
 - `notebooks/`: Algorithm implementations and experiments.
 - `src/`: Supporting Python modules.
 - `data/`: TSP problem instances.
+- `docs/`: HTML reports of algorithm implementations, experiments and results.
 - `images/`: Experimental visualizations.
 
 ## Academic Context
